@@ -49,7 +49,9 @@
                             <td>
                                 @if(in_array('finalizado', $emprestimo->getWorkflowObject()->current_places) && $emprestimo->user_id == Auth()->user()->id)
                                     @include('emprestimos.partials.delete-btn', ['emprestimo' => $emprestimo])
-                                    @endif
+                                @else
+                                    -
+                                @endif
                             </td>
                         </tr>
                     @endforeach
